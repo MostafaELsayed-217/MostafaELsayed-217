@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:185FA5,100:5DCAA5&height=200§ion=header&text=Mostafa%20El-Sayed&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%7C%20Computer%20Vision%20Engineer&descAlignY=58&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:185FA5,100:5DCAA5&height=200§ion=header&text=Mostafa%20El-Sayed&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%7C%20AI%20Engineer&descAlignY=58&descSize=18"/>
 </p>
 
 <div align="center">
@@ -10,7 +10,7 @@
   <a href="https://linkedin.com/in/mostafa-nfc">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:m.e.2172000@gmail.com">
+  <a href="mailto:mostafa.elsayed.ai@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=MostafaELsayed-217&style=for-the-badge&color=185FA5" alt="Profile views"/>
